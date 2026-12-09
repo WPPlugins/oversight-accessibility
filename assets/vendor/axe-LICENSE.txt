@@ -1,0 +1,10 @@
+axe-core
+https://github.com/dequelabs/axe-core
+Copyright (c) 2015-2024 Deque Systems, Inc.
+
+This bundled file (axe.min.js, v4.9.1) is licensed under the Mozilla Public
+License, Version 2.0 (MPL-2.0). A copy of the license is available at:
+https://www.mozilla.org/en-US/MPL/2.0/
+
+The full source code of axe-core is available at the repository above.
+axe-core is used here, unmodified, to perform automated accessibility testing.
